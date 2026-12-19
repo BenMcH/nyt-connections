@@ -58832,5 +58832,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1280,
+        "date": "2026-12-19",
+        "answers": [
+            {
+                "level": 0,
+                "group": "OPEN PUBLIC SPACES",
+                "members": [
+                    "COMMON",
+                    "GREEN",
+                    "QUAD",
+                    "SQUARE"
+                ]
+            },
+            {
+                "level": 1,
+                "group": "SOCIAL MEDIA PIC ADD-ONS",
+                "members": [
+                    "CAPTION",
+                    "FILTER",
+                    "STICKER",
+                    "TAG"
+                ]
+            },
+            {
+                "level": 2,
+                "group": "RUMMAGE (AROUND)",
+                "members": [
+                    "FERRET",
+                    "FISH",
+                    "FUMBLE",
+                    "ROOT"
+                ]
+            },
+            {
+                "level": 3,
+                "group": "ZODIAC SIGNS WITH LAST LETTER CHANGED",
+                "members": [
+                    "AQUARIUM",
+                    "ARIEL",
+                    "CANCEL",
+                    "LEG"
+                ]
+            }
+        ]
     }
 ]
